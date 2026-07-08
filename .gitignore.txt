@@ -1,0 +1,3 @@
+week2-task/PetImages/
+week2-task/.ipynb_checkpoints/
+*.keras
